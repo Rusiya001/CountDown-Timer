@@ -1,0 +1,232 @@
+@font-face {
+  font-family: 'PixelPurl';
+  src: url('/icons/PixelPurl.ttf') format('truetype');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'PixelPurl', sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  
+  background:transparent;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+main {
+  width: 460px;
+  height: 260px;
+  background-color: #12121f;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+#title {
+  font-size: 30px;
+  text-align: center;
+  padding-top: 5px;
+}
+
+#Input_view {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+#Input_view label {
+  font-size: 18px;
+}
+
+#Input_view input {
+  width: 100%;
+  padding: 4px 4px;
+  border-radius: 2px;
+  border: none;
+  background-color: #d9d9d9;
+  font-family: 'PixelPurl', sans-serif;
+  font-size: 15px;
+  height: 32px;
+  outline: none;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+#Date_time_view {
+  display: flex;
+  gap: 10px;
+}
+
+#Date_time_view > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  flex: 1;
+}
+
+#Date_time_view label {
+  font-size: 18px;
+}
+
+#Date_time_view input {
+  position: relative;
+  width: 100%;
+  padding: 4px 4px;
+  border-radius: 2px;
+  border: none;
+  background-color: #d9d9d9;
+  color: #000;
+  font-family: 'PixelPurl', sans-serif;
+  font-size: 15px;
+  height: 32px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  opacity: 0;
+}
+
+#input_section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+}
+
+#startButton {
+  padding: 4px 20px;
+  border-radius: 2px;
+  border: none;
+  background-color: #d9d9d9;
+  color: #000;
+  font-family: 'PixelPurl', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  align-self: center;
+  margin-top: 1px;
+}
+
+#startButton:hover {
+  padding: 6px 22px;
+  background-color: #bdbdbd;
+  transition: all 0.3s ease;
+}
+#CountDown_view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+}
+
+#event_title {
+  font-size: 24px;
+  text-align: center;
+}
+
+/* DAYS SECTION */
+#days_section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+#days_display {
+  display: flex;
+  gap: 8px;
+}
+
+#days_display span {
+  background-color: #d9d9d9;
+  color: #000;
+  font-size: 60px;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+#days_section p {
+  font-size: 14px;
+}
+
+/* BOTTOM ROW */
+#bottom_row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.time_block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.time_block div {
+  display: flex;
+  gap: 4px;
+}
+
+.time_block span {
+  background-color: #d9d9d9;
+  color: #000;
+  font-size: 28px;
+  width: 26px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.time_block p {
+  font-size: 12px;
+}
+
+.colon {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+/* RESET BUTTON */
+#resetButton {
+  padding: 4px 20px;
+  border-radius: 2px;
+  border: none;
+  background-color: #d9d9d9;
+  color: #000;
+  font-family: 'PixelPurl', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#resetButton:hover {
+    padding: 6px 22px;
+  background-color: #bdbdbd;
+  transition: all 0.3s ease;
+}

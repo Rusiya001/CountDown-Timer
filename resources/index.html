@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>CountDown-Timer</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main>
+
+      <!-- INPUT SECTION -->
+      <div id="input_section" >
+        <p id="title">New Event</p>
+
+        <div id="Input_view">
+          <label for="eventName">Enter Event Name:</label>
+          <input type="text" id="eventName" placeholder="Event Name">
+        </div>
+
+        <div id="Date_time_view">
+          <div>
+            <label for="eventDate">Enter Date</label>
+            <input type="date" id="eventDate">
+          </div>
+          <div>
+            <label for="eventTime">Enter Time</label>
+            <input type="time" id="eventTime">
+          </div>
+        </div>
+
+        <button id="startButton">Start</button>
+      </div>
+
+      <!-- COUNTDOWN SECTION -->
+      <div id="CountDown_view" style="display:none;">
+
+        <p id="event_title">Event Name</p>
+
+        <div id="days_section">
+          <div id="days_display">
+            <span id="days_tens">0</span>
+            <span id="days_units">0</span>
+          </div>
+          <p>Days</p>
+        </div>
+
+        <div id="bottom_row">
+          <div class="time_block">
+            <div>
+              <span id="hrs_tens">0</span>
+              <span id="hrs_units">0</span>
+            </div>
+            <p>Hrs</p>
+          </div>
+
+          <span class="colon">:</span>
+
+          <div class="time_block">
+            <div>
+              <span id="mins_tens">0</span>
+              <span id="mins_units">0</span>
+            </div>
+            <p>Mins</p>
+          </div>
+
+          <span class="colon">:</span>
+
+          <div class="time_block">
+            <div>
+              <span id="secs_tens">0</span>
+              <span id="secs_units">0</span>
+            </div>
+            <p>Secs</p>
+          </div>
+        </div>
+
+        <button id="resetButton">Reset</button>
+      </div>
+
+    </main>
+    <script src="/js/neutralino.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
